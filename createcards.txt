@@ -1,0 +1,3 @@
+What is React?:::A JavaScript library
+
+What is Node?:::A JavaScript runtime
